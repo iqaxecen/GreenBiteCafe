@@ -1,0 +1,5 @@
+body {font-family: Georgia, serif; margin:0; background:#f7fff0; color:#333;}
+nav {display:flex; justify-content:space-between; padding:20px; background:#88c057; color:white;}
+nav ul {list-style:none; display:flex; gap:15px; margin:0;}
+table {margin:20px auto; border-collapse:collapse;}
+td,th {border:1px solid #555; padding:10px;}
